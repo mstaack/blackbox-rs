@@ -26,7 +26,7 @@ defmt = "1"
 [dev-dependencies]
 embassy-executor = { version = "0.10", features = ["platform-cortex-m", "executor-thread", "defmt"] }
 cortex-m-rt = "0.7"
-heapless = "0.8"      # stack String for formatting numbers into labels
+heapless = "0.9"      # stack String for formatting numbers into labels
 defmt-rtt = "1"
 panic-probe = { version = "1", features = ["print-defmt"] }
 
